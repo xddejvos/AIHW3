@@ -105,7 +105,6 @@ class TravelTools:
         except ValueError as exc:
             return outcome("invalid_input", code="invalid_plan", message=str(exc))
         except Exception:
-            # Tool failures are recoverable; do not expose exception contents or secrets.
             return outcome("error", code="tool_error", message="Tool failed internally; revise the request or stop with unable_to_plan.")
 
     def _match_request(self, args: BaseModel) -> None:

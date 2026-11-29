@@ -9,4 +9,14 @@ __pycache__/
 build/
 dist/
 .coverage
+.coverage.*
+htmlcov/
 outputs/
+
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
