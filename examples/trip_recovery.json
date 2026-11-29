@@ -1,0 +1,12 @@
+{
+  "destination": "Rome",
+  "start_date": "2027-05-10",
+  "end_date": "2027-05-12",
+  "budget": 400,
+  "origin": "Prague",
+  "travelers": 1,
+  "currency": "EUR",
+  "preferences": {"pace": "relaxed", "interests": ["history", "nature"], "dietary": ["vegan"]},
+  "preferred_area": "center",
+  "lodging_max_total": 100
+}

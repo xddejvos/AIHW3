@@ -1,0 +1,12 @@
+{
+  "destination": "Paris",
+  "start_date": "2027-05-10",
+  "end_date": "2027-05-12",
+  "budget": 700,
+  "origin": "Prague",
+  "travelers": 1,
+  "currency": "EUR",
+  "preferences": {"pace": "balanced", "interests": ["art", "history"], "dietary": ["vegetarian"]},
+  "preferred_area": "center",
+  "lodging_max_total": 250
+}

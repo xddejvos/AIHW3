@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "homework-travel-agent"
+version = "1.0.0"
+description = "An explicit Responses API travel-planning agent with deterministic mock tools"
+requires-python = ">=3.11"
+dependencies = ["openai==3.60.0", "pydantic==2.14.4", "python-dotenv==1.2.4"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[project.scripts]
+travel-agent = "travel_agent.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/travel-agent" = ["data/mock_travel_data.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

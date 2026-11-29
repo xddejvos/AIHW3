@@ -1,0 +1,40 @@
+{
+  "source": "mock",
+  "currency": "EUR",
+  "price_basis": "Catalog base prices are per traveler; tool prices are totals for the whole party, in EUR cents.",
+  "supported_dietary": ["vegetarian", "vegan", "gluten-free"],
+  "destinations": {
+    "Paris": {
+      "flight_per_person_cents": 18000,
+      "food_per_person_day_cents": 3000,
+      "weather": ["sunny", "cloudy", "light rain"],
+      "temperature_c": 19,
+      "lodging": [
+        {"id": "PAR-CENTER", "name": "Mock Central Stay", "area": "center", "night_per_person_cents": 9000},
+        {"id": "PAR-OUTER", "name": "Mock Garden Stay", "area": "outer", "night_per_person_cents": 4500}
+      ],
+      "activities": [
+        {"id": "PAR-ART", "name": "Mock art gallery", "tags": ["art", "history"], "price_cents": 1500, "open_weekdays": [0, 2, 3, 4, 5, 6], "duration_minutes": 90, "indoor": true},
+        {"id": "PAR-PARK", "name": "Mock riverside gardens", "tags": ["nature", "walking", "art"], "price_cents": 0, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "duration_minutes": 60, "indoor": false},
+        {"id": "PAR-OLD", "name": "Mock historic quarter", "tags": ["history", "architecture", "walking"], "price_cents": 500, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "duration_minutes": 75, "indoor": false},
+        {"id": "PAR-MARKET", "name": "Mock food market", "tags": ["food", "culture"], "price_cents": 0, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "duration_minutes": 60, "indoor": true}
+      ]
+    },
+    "Rome": {
+      "flight_per_person_cents": 14000,
+      "food_per_person_day_cents": 2500,
+      "weather": ["sunny", "cloudy", "light rain"],
+      "temperature_c": 22,
+      "lodging": [
+        {"id": "ROM-CENTER", "name": "Mock Forum Stay", "area": "center", "night_per_person_cents": 11000},
+        {"id": "ROM-OUTER", "name": "Mock Metro Stay", "area": "outer", "night_per_person_cents": 3500}
+      ],
+      "activities": [
+        {"id": "ROM-RUINS", "name": "Mock ancient ruins", "tags": ["history", "architecture"], "price_cents": 1800, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "duration_minutes": 90, "indoor": false},
+        {"id": "ROM-PARK", "name": "Mock hill gardens", "tags": ["nature", "walking", "history"], "price_cents": 0, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "duration_minutes": 60, "indoor": false},
+        {"id": "ROM-ART", "name": "Mock sculpture gallery", "tags": ["art", "culture", "history"], "price_cents": 1200, "open_weekdays": [1, 2, 3, 4, 5, 6], "duration_minutes": 75, "indoor": true},
+        {"id": "ROM-MARKET", "name": "Mock covered market", "tags": ["food", "culture"], "price_cents": 0, "open_weekdays": [0, 1, 2, 3, 4, 5, 6], "duration_minutes": 60, "indoor": true}
+      ]
+    }
+  }
+}
